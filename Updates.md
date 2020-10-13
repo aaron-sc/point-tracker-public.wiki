@@ -1,5 +1,11 @@
 # Update Log
 
+## Version 2.0.2
+* Got rid of rounded corners in navbar
+* Cleaned CSS file a bit
+* Changed color of notification background
+
+
 ## Version 2.0.1
 * Min password length is now 6
 * NEW date picker 
