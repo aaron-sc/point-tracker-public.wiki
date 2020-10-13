@@ -8,4 +8,4 @@
 * Password required when changing teams
 * The login cookies now store uid instead of uname
 * Code and file cleanup
-* Added version in top right of landing page (links to this page)
+* Added version in bottom right of landing page (links to this page)
